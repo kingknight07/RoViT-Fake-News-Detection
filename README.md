@@ -142,15 +142,17 @@ This script is fully optimized for **Kaggle GPU T4 × 2** accelerators.
 
 ---
 
-## 👥 Contributing Authors
+## 👥 Contributing Authors & Affiliations
 
-*   **Ramesh Kumar Bhukya**  
-    Department of Computer Science and Engineering, United College of Engineering and Research, Allahabad/Prayagraj, India  
-*   **Ayush Shukla**  
-    Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, UP, India  
-    *Email:* [shuklaayush0704@gmail.com](mailto:shuklaayush0704@gmail.com)  
-*   **Nirbhay Singh**  
-    Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, UP, India  
+*   **Ramesh K. Bhukya** (Corresponding Author ✉️: [rkbhukya@iiita.ac.in](mailto:rkbhukya@iiita.ac.in))
+    *   <sup>1</sup> Department of Electronics and Communication Engineering, Indian Institute of Information Technology Allahabad, Deoghat, Jhalwa, Prayagraj, Uttar Pradesh 211015, India
+    *   <sup>2</sup> Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, Uttar Pradesh 211010, India
+    *   <sup>3</sup> Department of Electronics and Communication Engineering, Guru Ghasidas Vishwavidyalaya, Bilaspur, Bilaspur, Chhattisgarh 495009, India
+*   **Ayush Shukla**
+    *   Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, Uttar Pradesh 211010, India  
+    *   *Email:* [shuklaayush0704@gmail.com](mailto:shuklaayush0704@gmail.com)
+*   **Nirbhay Singh**
+    *   Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, Uttar Pradesh 211010, India  
 
 ---
 
@@ -159,7 +161,7 @@ If you use this code or model in your research, please cite our paper:
 ```bibtex
 @article{bhukya2026rovit,
   title={Multimodal Social Media Fake News Detection Using RoBERTa and Vision Transformer Encoders with Reliability Aware Adaptive Fusion},
-  author={Bhukya, Ramesh Kumar and Shukla, Ayush and Singh, Nirbhay},
+  author={Bhukya, Ramesh K. and Shukla, Ayush and Singh, Nirbhay},
   journal={Discover Computing},
   year={2026},
   publisher={Springer Nature},
