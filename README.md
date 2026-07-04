@@ -145,14 +145,12 @@ This script is fully optimized for **Kaggle GPU T4 × 2** accelerators.
 ## 👥 Contributing Authors & Affiliations
 
 *   **Ramesh K. Bhukya** (Corresponding Author ✉️: [rkbhukya@iiita.ac.in](mailto:rkbhukya@iiita.ac.in))
-    *   <sup>1</sup> Department of Electronics and Communication Engineering, Indian Institute of Information Technology Allahabad, Deoghat, Jhalwa, Prayagraj, Uttar Pradesh 211015, India
-    *   <sup>2</sup> Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, Uttar Pradesh 211010, India
-    *   <sup>3</sup> Department of Electronics and Communication Engineering, Guru Ghasidas Vishwavidyalaya, Bilaspur, Bilaspur, Chhattisgarh 495009, India
+    *   Department of Electronics and Communication Engineering, Indian Institute of Information Technology Allahabad, Deoghat, Jhalwa, Prayagraj, Uttar Pradesh 211015, India
 *   **Ayush Shukla**
     *   Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, Uttar Pradesh 211010, India  
     *   *Email:* [shuklaayush0704@gmail.com](mailto:shuklaayush0704@gmail.com)
 *   **Nirbhay Singh**
-    *   Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, Uttar Pradesh 211010, India  
+    *   Department of Electronics and Communication Engineering, Guru Ghasidas Vishwavidyalaya, Bilaspur, Bilaspur, Chhattisgarh 495009, India  
 
 ---
 
