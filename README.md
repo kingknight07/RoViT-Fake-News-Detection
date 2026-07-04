@@ -157,7 +157,7 @@ This script is fully optimized for **Kaggle GPU T4 × 2** accelerators.
 ## 📄 Citation
 If you use this code or model in your research, please cite our paper:
 ```bibtex
-@article{bhukya2026rovit,
+@article{rovit2026,
   title={Multimodal Social Media Fake News Detection Using RoBERTa and Vision Transformer Encoders with Reliability Aware Adaptive Fusion},
   author={Bhukya, Ramesh K. and Shukla, Ayush and Singh, Nirbhay},
   journal={Discover Computing},
